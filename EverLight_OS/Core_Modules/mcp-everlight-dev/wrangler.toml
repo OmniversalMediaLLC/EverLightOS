@@ -1,0 +1,12 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "everlight-ai"
+account_id = "74b94b7ffc15701b77e53f81bea03813"
+compatibility_date = "2026-04-20"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "npm run build"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
